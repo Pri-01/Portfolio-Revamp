@@ -1,0 +1,139 @@
+.services{
+    background-image: var(--second-gradient);
+    /* animation:slideLeft 0.5s linear forwards;
+    opacity: 0; */
+    /* min-width: 100vw;
+    overflow: hidden; */
+}
+
+
+.swiper-wrapper{
+margin-bottom: 52px;
+}
+
+.services__container{
+    text-align: center;
+}
+
+.services__subtitle{
+    color: var(--title-color);
+    font-size: var(--tiny-font-size);
+    font-weight: 700;
+    margin-bottom: 65px;
+    display: block;
+}
+
+.services__title{
+    font-size: var(--h4-font-size);
+    margin-bottom: 15px;
+}
+
+.services__desc{
+    min-height: 175px;
+}
+
+.swiper-horizontal > .swiper-pagination-bullets{
+    width: auto;
+    position: relative;
+    display: inline-block;
+}
+
+.swiper-horizontal > .swiper-pagination-bullets::before{
+    content: '' ;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(50%);
+    height: 2px;
+    width: 100%;
+    background-color: var(--title-color);
+}
+
+.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet{
+    border: 2px solid var(--title-color);
+    background-color: var(--container-color);
+    z-index: 1;
+    position: relative;
+    opacity: 1;
+    margin: 0;
+    transition: all 0.3s;
+}
+
+.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet:not(:last-child){
+
+    margin-right: 20px;
+}
+
+.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet-active{
+    background-color: var(--primary-color);
+    width: 13px;
+    height: 13px;
+    top: 2px;
+}
+
+.card-one{
+    /* box-shadow: 1px 1px 40px #012290f7,
+    1px 1px 20px #0053b8f7; */
+    box-shadow: 0 0 10px #0ef,
+    0 0 25px #0ef;
+    margin-top: 22px;
+    background: var(--third-gradient);
+    /* transition: background 0.5s, transform 0.5s; */
+}
+
+.card-one:hover{
+    box-shadow: 0 0 10px cyan,
+    0 0 25px cyan,0 0 50px cyan,
+    0 0 100px cyan, 0 0 200px cyan ;
+    /* transform: translateY(-15px); */
+    transition: transform 0.5s;
+    transform: translateY(-15px);
+}
+
+.section__title
+{
+    animation: slideTop 1s ease forwards ;
+    opacity: 0; 
+}
+
+.section__subtitle{
+    animation: slideLeft 1s ease forwards 0.4s;
+    opacity: 0; 
+}
+
+
+.services__container{
+    animation: slideLeft 1s ease forwards 0.8s;
+    opacity: 0;
+}
+
+.hidden1{
+    visibility: hidden;
+    min-width: 100vw;
+    overflow: hidden;
+}
+.hidden{
+    animation: hide 1s ease 10s;
+    opacity: 0;
+    min-width: 100vw;
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes hide{
+    0%{
+        opacity: 1;
+    }
+    25%{
+        opacity: 0.8;
+    }
+    50%{
+        opacity: 0.5;
+    }
+    75%{
+        opacity: 0.2;
+    }
+    100%{
+        opacity: 0;
+    }
+}

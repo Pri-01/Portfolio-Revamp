@@ -1,0 +1,125 @@
+.portfoio{
+    background-image: var(--first-gradient);
+    animation: slideRight 1s linear forwards 0.4s;
+    opacity: 0; 
+    min-width: 100vw;
+    overflow: hidden;
+}
+
+
+.portfolio__list{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 15px;
+    column-gap: 40px;
+    margin-bottom: 60px;
+}
+
+.portfolio__list-item{
+    color: var(--title-color);
+    font-size: var(--tiny-font-size);
+    font-weight: 700;
+    position: relative;
+    transition: all 0.7s;
+}
+
+.portfolio__list-item::before{
+    content: '';
+    width: 0px;
+    height: 2px;
+    max-width: 60%;
+    background-color: var(--primary-color);
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    transition: all 0.3s;
+}
+
+.active-work{
+    color: var(--primary-color);
+}
+
+.active-work::before,
+.portfolio__list-item:hover::before{
+    width: 40px;
+}
+
+.portfolio__container{
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+    /* animation: slideLeft 1s linear forwards;
+    opacity: 0;  */
+}
+
+
+
+.portfolio__img-wrapper{
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.portfolio__img{
+    height: 180px;
+    /* width: 80%; */
+    object-fit: cover;
+    vertical-align: middle;
+    transition: all 0.6s;
+    animation: slideLeft 1s ease forwards 0.4s;
+    opacity: 0; 
+}
+
+.portfolio__items:hover .portfolio__img{
+    transform: scale(1.04);
+}
+
+.portfolio__category{
+    color: var(--primary-color);
+    font-size: var(--tiny-font-size);
+    font-weight: 700;
+    margin-bottom: 5px;
+    display: block;
+    /* animation: slideRight 1s ease forwards 1.6s;
+    opacity: 0;  */
+}
+
+.portfolio__category,
+.portfolio__desc{
+    margin-top: 30px;
+}
+
+.portfolio__title{
+    font-size: var(--h4-font-size);
+    /* animation: slideRight 1s ease forwards 1.9s;
+    opacity: 0;  */
+}
+
+.portfolio__desc{
+    min-height: 125px;
+    /* animation: slideRight 1s ease forwards 2.1s;
+    opacity: 0;  */
+}
+
+.portfoio .card-two{
+    position: relative;
+    box-shadow: 0 0 10px #0ef,
+    0 0 25px #0ef;
+    background-image: var(--third-gradient);
+    /* animation: slideRight 1s ease forwards 0.4s;
+    opacity: 0; */
+}  
+
+.portfoio .card-two:hover{
+    box-shadow: 0 0 10px #0ef,
+    0 0 25px #0ef;
+    background: var(--third-gradient);
+    box-shadow: 0 0 10px cyan,
+    0 0 25px cyan,0 0 50px cyan,
+    0 0 100px cyan, 0 0 200px cyan ;
+    transition: transform 0.5s;
+}
+
+.hide__container{
+    max-width: 1300px;
+    opacity: 0;
+}

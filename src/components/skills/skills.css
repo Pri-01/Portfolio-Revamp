@@ -1,0 +1,122 @@
+.skills{
+    background-image: var(--third-gradient);
+    animation:slideRight 0.5s linear forwards 0.8s;
+    opacity: 0;
+    min-width: 100vw;
+    overflow: hidden;
+}
+
+.skills__container{
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 70px;
+}
+
+
+.skills__item{
+    box-shadow: 0 0 10px #0ef,
+    0 0 25px #0ef;
+} 
+
+.skills__item:hover{
+    box-shadow: 0 0 10px cyan,
+    0 0 25px cyan,0 0 50px cyan,
+    0 0 100px cyan, 0 0 200px cyan ;
+    transition: transform 0.5s;
+    transform: translateY(-15px);
+
+}
+/* .skills__item:hover{
+    background: url("c.png");
+    background-repeat: no-repeat;
+    object-fit: cover;
+    transition: all 1s;
+} */
+
+.skills__titles,
+.skills__desc{
+    padding-inline: 30px;
+}
+
+.skills__titles{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.skills__name{
+    font-size: var(--largest-font-size);
+}
+
+.skills__number{
+    color: var(--title-color);
+    font-weight: 700;
+}
+
+.skills__number span{
+    color: var(--primary-color);
+}
+
+.skills__desc{
+    margin-bottom: 30px;
+    min-height: 210px;
+}
+
+.skills__bar,
+.skills__percentage{
+    height: 2px;
+}
+
+.skills__bar{
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.skills__percentage{
+    display: block;
+    background-color: var(--primary-color);
+    position: relative;
+    /* animation: animate 1s 1s cubic-bezier(1,0,0.5,1) forwards;
+    transform: scaleX(0);
+    transform-origin: left; */
+}
+
+.sp{
+    background-color: var(--container-color);
+    border: 2px solid var(--border-color);
+    box-shadow: var(--shadow);
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    position: absolute;
+    right: 0;
+    top: -12px;
+    /* animation: animate 1s 1s cubic-bezier(1,0,0.5,1) forwards;
+    transform: scaleX(0);
+    transform-origin: left; */
+}
+/* .skills__name,
+.skills__number{
+    animation:show-text 0.5s 1.5s linear forwards;
+    opacity: 0;
+} */
+
+.hidden2{
+    padding-bottom: 220px;
+    position: relative;
+    visibility: hidden;
+    min-width: 100vw;
+}
+
+
+@keyframes show-text {
+    100%{
+        opacity: 1;
+    }
+}
+
+@keyframes animate {
+    100%{
+        transform: scaleX(1);
+    }
+}
