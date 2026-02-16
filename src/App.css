@@ -181,12 +181,11 @@ img {
     overflow: hidden;
 }
 
-.container {
+/* .container {
     max-width: 1300px;
-    /* padding-inline: 12px ; */
     padding-inline: 12px !important;
     margin-inline: auto;
-}
+} */
 
 /* .hide__container {
     max-width: 1300px;
